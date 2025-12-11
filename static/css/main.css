@@ -37,7 +37,17 @@ nav{
     width: 1em;
     height: 1em;
 }
-
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+}
 /*slideshow*/
 #slideshow{
     background-color: white;
